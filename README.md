@@ -24,7 +24,6 @@ Legacy order data lives in an old warehouse. Moving it to the cloud is not a pla
 
 ![Architecture diagram](docs/architecture.svg)
 
-The same flow in Mermaid (GitHub renders this natively, so it stays easy to edit):
 
 ```mermaid
 flowchart LR
